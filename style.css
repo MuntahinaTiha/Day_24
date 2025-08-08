@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  background-color: #8b39ae7d;
+  color: #791290;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+}
+
+#message-box {
+  overflow: hidden;
+  width: 100%;
+  text-align: center;
+}
+
+#message {
+  font-size: 2em;
+  position: relative;
+  opacity: 1;
+  left: 0%;
+  transition: all 1s cubic-bezier(0,.92,.78,.29);
+}
+
+.show {
+  opacity: 2;
+  left: 0;
+}
